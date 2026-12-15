@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap');
+
+:root {
+  --color-dark: #1E1E25;
+  --color-blue: #1F5DFD;
+  --color-lime: #9BFD1F;
+  --color-bg: #E7E7E9;
+  --color-gray: #9090A6;
+  --color-stroke: #D1D1DE;
+  --color-white: #FFFFFF;
+
+  --font-main: 'Unbounded', sans-serif;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--color-bg);
+  color: var(--color-dark);
+}
+
+.container {
+    width: 100%;
+    max-width: 1530px;
+    padding: 0 18px;
+    margin: 0 auto;
+}
