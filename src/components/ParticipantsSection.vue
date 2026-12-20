@@ -24,7 +24,6 @@ const gallery = Object.values(
 <template>
   <section class="participants" id="participants">
     <div class="container participants__inner">
-
     
       <div class="participants__head">
         <SectionTitle :icon="Participants_icon" title="Участники" />
