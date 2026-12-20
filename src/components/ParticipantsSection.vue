@@ -7,11 +7,11 @@ import PhotoModal from './PhotoModal.vue'
 import Participants_icon from '../assets/Participants_icon.svg'
 import arrowUp from '../assets/arrow_up_right.svg'
 
-import p1 from '../assets/participants/1.jpg'
-import p2 from '../assets/participants/2.jpg'
-import p3 from '../assets/participants/3.jpg'
-import p4 from '../assets/participants/4.jpg'
-import p5 from '../assets/participants/5.jpg'
+import p1 from '../assets/Participants/1.jpg'
+import p2 from '../assets/Participants/2.jpg'
+import p3 from '../assets/Participants/3.jpg'
+import p4 from '../assets/Participants/4.jpg'
+import p5 from '../assets/Participants/5.jpg'
 
 const leftPhotos = [p1, p2]
 const rightPhotos = [p3, p4, p5]
