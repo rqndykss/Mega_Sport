@@ -136,7 +136,7 @@ color: var(--color-dark);
     display: block;
     width: 28px;
   height: 7px;
-  margin: 40px auto 0;
+  margin: 40px auto 120px;
 }
 
 /* планшик)) */
@@ -165,11 +165,9 @@ color: var(--color-dark);
   }
   .hero__title { font-size: 30px; }
   .hero__btn { padding: 0 30px; }
-
   .hero__image { height: 178px; border-radius: 20px; }
   .hero__date { left: 20px; bottom: 20px; gap: 6px; }
   .tag { padding: 4px 12px; font-size: 12px; line-height: 1.3; }
-
   .hero__down { margin-top: 20px; }
 }
 
