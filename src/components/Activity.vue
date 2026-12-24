@@ -6,7 +6,7 @@ import starIcon from '@/assets/starIcon.svg';
 const tabs = [{
     id: 'static',
     label: 'Статичная зона',
-    items: [
+    items: [                            
         'Выставочные объекты и автомобили будут размещены на основной территории Гребного Канала вдоль основной набережной, с разделением на тематические подзоны.',
       'Сцена на набережной канала будет постоянно предлагать вам выступления приглашенных исполнителей, лекции, конкурсы, спонсорские программы и розыгрыши.',
       'Вас ждет множество уникальных объектов от наших спонсоров.',
@@ -86,6 +86,7 @@ const activeTab = computed(() => tabs.find(t => t.id === activeId.value))
         line-height: 130%;
         letter-spacing: 0.1em;
         color: var(--dark);
+        transition: background-color 0.2s, color 0.2s;
     }
 
     .tab--active,
